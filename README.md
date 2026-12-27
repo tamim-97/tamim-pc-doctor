@@ -29,7 +29,7 @@
 1. **[حمّل الملف](https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
 3. وافق من ويندوز يطلب صلاحية المدير، لأن البرنامج ينصب بمجلد Program Files.
-4. افتح **برق دكتور** واضغط **افحص الحاسبة**. النسخة 1.1.0 بعدها تطلع باسمها القديم tamim PC Doctor، وهو نفس البرنامج.
+4. افتح **برق دكتور** واضغط **افحص الحاسبة**. اسمه القديم tamim PC Doctor.
 
 > حمّل البرنامج من هذه الصفحة بس. إذا وصلك الملف من مكان ثاني، لا تشغله.
 
@@ -81,7 +81,7 @@
 
 <details><summary><b>يرسل معلومات حاسبتي لأحد؟</b></summary>
 
-لا. البرنامج يشتغل بدون نت، وما يرسل ولا يستقبل أي شي.
+لا. يستخدم النت حتى يشوف التحديثات وينزلها بس، وما يرسل معلومات حاسبتك.
 
 </details>
 <details><summary><b>ليش يطلب صلاحية المدير؟</b></summary>
@@ -106,7 +106,7 @@
 </details>
 <details><summary><b>شلون أحدّث البرنامج؟</b></summary>
 
-البرنامج ما يستخدم النت، فما يحدّث نفسه. حمّل آخر نسخة من هذه الصفحة وثبتها فوق القديمة.
+يحدّث نفسه من نسخة 1.2.0 وفوق: من تنزل نسخة جديدة يطلب منك تحدّث، وتضغط زر واحد. إذا نسختك 1.1.0 أو أقدم، حمّل الجديدة من هذه الصفحة مرة وحدة وثبتها فوق القديمة.
 
 </details>
 <details><summary><b>شلون أتأكد إن الملف أصلي؟</b></summary>
@@ -141,7 +141,7 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 
 <h2 id="english">English</h2>
 
-**Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. It is free and works offline.
+**Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. It is free, and goes online only for updates.
 
 <p align="center">
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Barq Doctor"></a>
@@ -158,10 +158,10 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 
 1. Download the installer and run it. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the app has no paid signature.
 2. Allow administrator access when Windows asks. The app installs into Program Files.
-3. Press **English** at the top of the app, then **Check this PC**. Version 1.1.0 still shows its old name, tamim PC Doctor. It is the same app.
+3. Press **English** at the top of the app, then **Check this PC**. The old name of the app was tamim PC Doctor.
 
 <p align="center"><img src="docs/english.png" width="760" alt="A finished check-up in English (sample figures)"></p>
 
-The check-up only reads and changes nothing. Clean-up removes only what you select, and never your documents, photos, downloads, saved passwords or browser history. It is not an antivirus. The app does not update itself, so download new versions from this page.
+The check-up only reads and changes nothing. Clean-up removes only what you select, and never your documents, photos, downloads, saved passwords or browser history. It is not an antivirus. From version 1.2.0 the app updates itself. If you have an older version, download the new one from this page once.
 
 For help or requests, message `tamim.iq` on Discord. Works on Windows 10 and 11 (64-bit).
