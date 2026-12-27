@@ -1,9 +1,9 @@
 <div dir="rtl">
 
-<p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="tamim PC Doctor: يفحص حاسبتك، ويشرح المشكلة ببساطة، وينظف الملفات الزايدة بأمان. لويندوز 10 و11."></p>
+<p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="برق دكتور: يفحص حاسبتك، ويشرح المشكلة ببساطة، وينظف الملفات الزايدة بأمان. لويندوز 10 و11."></p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل PC Doctor"></a>
+<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل برق دكتور"></a>
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help.png" height="50" alt="ديسكورد"></a>
 </p>
@@ -29,7 +29,7 @@
 1. **[حمّل الملف](https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
 3. وافق من ويندوز يطلب صلاحية المدير، لأن البرنامج ينصب بمجلد Program Files.
-4. افتح **tamim PC Doctor** واضغط **افحص الحاسبة**.
+4. افتح **برق دكتور** واضغط **افحص الحاسبة**. النسخة 1.1.0 بعدها تطلع باسمها القديم tamim PC Doctor، وهو نفس البرنامج.
 
 > حمّل البرنامج من هذه الصفحة بس. إذا وصلك الملف من مكان ثاني، لا تشغله.
 
@@ -141,10 +141,10 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 
 <h2 id="english">English</h2>
 
-**tamim PC Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. It is free and works offline.
+**Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. It is free and works offline.
 
 <p align="center">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download PC Doctor"></a>
+<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Barq Doctor"></a>
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help-en.png" height="50" alt="Discord"></a>
 </p>
@@ -158,7 +158,7 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 
 1. Download the installer and run it. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the app has no paid signature.
 2. Allow administrator access when Windows asks. The app installs into Program Files.
-3. Press **English** at the top of the app, then **Check this PC**.
+3. Press **English** at the top of the app, then **Check this PC**. Version 1.1.0 still shows its old name, tamim PC Doctor. It is the same app.
 
 <p align="center"><img src="docs/english.png" width="760" alt="A finished check-up in English (sample figures)"></p>
 
