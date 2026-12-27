@@ -11,8 +11,8 @@
 <p align="center" dir="rtl">مجاني، وما يحتاج مفتاح ولا تسجيل.</p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/tamim-pc-doctor?label=version&color=1a49ff" alt="آخر نسخة"></a>
-<img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-1a49ff" alt="ويندوز 10 و 11">
+<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/tamim-pc-doctor?label=version&color=0b6b63" alt="آخر نسخة"></a>
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0b6b63" alt="ويندوز 10 و 11">
 </p>
 
 <p align="center" dir="rtl"><a href="#install">التثبيت</a> · <a href="#scan">الفحص</a> · <a href="#clean">التنظيف</a> · <a href="#startup">برامج التشغيل</a> · <a href="#report">التقرير</a> · <a href="#faq">أسئلة شائعة</a> · <a href="#contact">تواصل</a> · <a href="#english">English</a></p>
