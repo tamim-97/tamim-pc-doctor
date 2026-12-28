@@ -3,12 +3,12 @@
 <p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="برق دكتور: يفحص حاسبتك، ويشرح المشكلة ببساطة، وينظف الملفات الزايدة بأمان. لويندوز 10 و11."></p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل برق دكتور"></a>
+<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل تميم برق"></a>
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help.png" height="50" alt="ديسكورد"></a>
 </p>
 
-<p align="center" dir="rtl">مجاني، وما يحتاج مفتاح ولا تسجيل.</p>
+<p align="center" dir="rtl"><b>برق دكتور صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح الأقسام الأربعة.</p>
 
 <p align="center" dir="rtl">
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/tamim-pc-doctor?label=version&color=0b6b63" alt="آخر نسخة"></a>
@@ -28,8 +28,12 @@
 
 1. **[حمّل الملف](https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
-3. وافق من ويندوز يطلب صلاحية المدير، لأن البرنامج ينصب بمجلد Program Files.
-4. افتح **برق دكتور** واضغط **افحص الحاسبة**. اسمه القديم tamim PC Doctor.
+3. افتح **تميم برق** وابدأ التجربة المجانية (30 دقيقة، مرة وحدة لكل حاسبة)، أو اكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
+4. اضغط **نزّل** عند برق دكتور وافتحه، وبعدها **ابدأ الفحص**. اسمه القديم tamim PC Doctor، وچان مجاني قبل ما ينضم لتميم برق.
+
+البرنامج يفتح بالإنگليزي وبالوضع الغامق. للعربي اضغط زر **ع** فوگ يمّ الجرس.
+
+عندك البرنامج القديم؟ حدّثه عادي، وينقلك لتميم برق ويه بياناتك ومفتاحك، وبعدها يشيل القديم. ممكن ويندوز يطلب موافقتك مرة.
 
 > حمّل البرنامج من هذه الصفحة بس. إذا وصلك الملف من مكان ثاني، لا تشغله.
 
@@ -75,18 +79,16 @@
 
 بعد الفحص اضغط **احفظ PDF**. يطلع ملف بيه حالة الحاسبة وشنو يحتاج حل، وينفع محل الصيانة ينطيه للزبون. ما بيه اسم المستخدم، ولا أرقام تسلسلية، ولا أسماء برامجك.
 
-<p align="center" dir="rtl"><img src="docs/report.png" width="760" alt="قسم التقرير"></p>
-
 <h2 id="faq">أسئلة شائعة</h2>
 
 <details><summary><b>يرسل معلومات حاسبتي لأحد؟</b></summary>
 
-لا. يستخدم النت حتى يشوف التحديثات وينزلها بس، وما يرسل معلومات حاسبتك.
+نتيجة الفحص ما تنرسل لأحد. البرنامج يستخدم النت للتحديثات وللتأكد من المفتاح، ويعرف الحاسبة برمز بس.
 
 </details>
 <details><summary><b>ليش يطلب صلاحية المدير؟</b></summary>
 
-للتثبيت، ولتنظيف ملفات النظام، ولقراءة عمر الهارد وحرارته. يطلبها وقت الحاجة بس.
+لتنظيف ملفات النظام، ولقراءة عمر الهارد وحرارته. يطلبها وقت الحاجة بس.
 
 </details>
 <details><summary><b>حرارة المعالج ما تظهر؟</b></summary>
@@ -106,7 +108,7 @@
 </details>
 <details><summary><b>شلون أحدّث البرنامج؟</b></summary>
 
-يحدّث نفسه من نسخة 1.2.0 وفوق: من تنزل نسخة جديدة يطلب منك تحدّث، وتضغط زر واحد. إذا نسختك 1.1.0 أو أقدم، حمّل الجديدة من هذه الصفحة مرة وحدة وثبتها فوق القديمة.
+التحديثات توصل وحدها. إذا نسختك 1.1.0 أو أقدم، حمّل تميم برق من هذه الصفحة مرة وحدة.
 
 </details>
 <details><summary><b>شلون أتأكد إن الملف أصلي؟</b></summary>
@@ -141,10 +143,12 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 
 <h2 id="english">English</h2>
 
-**Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. It is free, and goes online only for updates.
+**Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. 
+
+<p align="center"><b>Barq Doctor is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
 
 <p align="center">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Barq Doctor"></a>
+<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
 <a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help-en.png" height="50" alt="Discord"></a>
 </p>
@@ -157,11 +161,11 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 </p>
 
 1. Download the installer and run it. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the app has no paid signature.
-2. Allow administrator access when Windows asks. The app installs into Program Files.
-3. Press **English** at the top of the app, then **Check this PC**. The old name of the app was tamim PC Doctor.
+2. Start the free trial (30 minutes, once per computer) or enter your key. No key yet? [Ask on Discord](https://discord.gg/KgVJQ3M3mH).
+3. Press **Download** on Barq Doctor, open it and press **Start the check**. It was called tamim PC Doctor, and was free before it joined Tamim Barq.
 
 <p align="center"><img src="docs/english.png" width="760" alt="A finished check-up in English (sample figures)"></p>
 
-The check-up only reads and changes nothing. Clean-up removes only what you select, and never your documents, photos, downloads, saved passwords or browser history. It is not an antivirus. From version 1.2.0 the app updates itself. If you have an older version, download the new one from this page once.
+The check-up only reads and changes nothing. Clean-up removes only what you select, and never your documents, photos, downloads, saved passwords or browser history. It is not an antivirus. Updates arrive by themselves. If your version is older than 1.2.0, download Tamim Barq from this page once.
 
 For help or requests, message `tamim.iq` on Discord. Works on Windows 10 and 11 (64-bit).
