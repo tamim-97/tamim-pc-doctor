@@ -3,15 +3,15 @@
 <p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="برق دكتور: يفحص حاسبتك، ويشرح المشكلة ببساطة، وينظف الملفات الزايدة بأمان. لويندوز 10 و11."></p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل تميم برق"></a>
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل تميم برق"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help.png" height="50" alt="ديسكورد"></a>
 </p>
 
 <p align="center" dir="rtl"><b>برق دكتور صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح الأقسام الأربعة.</p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/tamim-pc-doctor?label=version&color=0b6b63" alt="آخر نسخة"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="آخر نسخة"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0b6b63" alt="ويندوز 10 و 11">
 </p>
 
@@ -26,7 +26,7 @@
 
 <h2 id="install">التثبيت</h2>
 
-1. **[حمّل الملف](https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe)** وشغّله من مجلد التنزيلات.
+1. **[حمّل الملف](https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
 3. افتح **تميم برق** وابدأ التجربة المجانية (30 دقيقة، مرة وحدة لكل حاسبة)، أو اكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
 4. اضغط **نزّل** عند برق دكتور وافتحه، وبعدها **ابدأ الفحص**. اسمه القديم tamim PC Doctor، وچان مجاني قبل ما ينضم لتميم برق.
@@ -116,10 +116,10 @@
 افتح PowerShell واكتب:
 
 ```powershell
-Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
+Get-FileHash "$HOME\Downloads\TamimBarq-Setup.exe"
 ```
 
-وقارن الناتج ويا رقم SHA-256 المكتوب [بصفحة النسخة](https://github.com/tamim-97/tamim-pc-doctor/releases/latest).
+وقارن الناتج ويا رقم SHA-256 المكتوب [بصفحة النسخة](https://github.com/tamim-97/barq-mail/releases/latest).
 
 </details>
 <details><summary><b>شلون أحذف البرنامج؟</b></summary>
@@ -148,8 +148,8 @@ Get-FileHash "$HOME\Downloads\PCDoctor-Setup.exe"
 <p align="center"><b>Barq Doctor is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
 
 <p align="center">
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest/download/PCDoctor-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
-<a href="https://github.com/tamim-97/tamim-pc-doctor/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help-en.png" height="50" alt="Discord"></a>
 </p>
 
