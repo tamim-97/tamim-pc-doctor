@@ -8,7 +8,7 @@
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-help.png" height="50" alt="ديسكورد"></a>
 </p>
 
-<p align="center" dir="rtl"><b>برق دكتور صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح الأقسام الأربعة.</p>
+<p align="center" dir="rtl"><b>برق دكتور صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح كل الأقسام.</p>
 
 <p align="center" dir="rtl">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="آخر نسخة"></a>
@@ -145,7 +145,7 @@ Get-FileHash "$HOME\Downloads\TamimBarq-Setup.exe"
 
 **Barq Doctor** checks your Windows PC, explains problems in simple words, and safely removes leftover files. 
 
-<p align="center"><b>Barq Doctor is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
+<p align="center"><b>Barq Doctor is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens every section.</p>
 
 <p align="center">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
